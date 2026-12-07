@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Miguel Angel",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led", "id": "led_rojo", "top": -150, "left": 120, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "led_amarillo", "top": -150, "left": 170, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-led", "id": "led_azul", "top": -150, "left": 220, "attrs": { "color": "blue" } },
+    { "type": "wokwi-resistor", "id": "r_rojo", "top": -70, "left": 90, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r_amarillo", "top": -70, "left": 140, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r_azul", "top": -70, "left": 190, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-pushbutton", "id": "boton", "top": -140, "left": 300, "attrs": { "color": "green" } }
+  ],
+  "connections": [
+    [ "uno:6", "r_rojo:2", "red", [] ],
+    [ "r_rojo:1", "led_rojo:A", "red", [] ],
+    [ "led_rojo:C", "uno:GND.1", "black", [] ],
+    [ "uno:7", "r_amarillo:2", "orange", [] ],
+    [ "r_amarillo:1", "led_amarillo:A", "orange", [] ],
+    [ "led_amarillo:C", "uno:GND.1", "black", [] ],
+    [ "uno:8", "r_azul:2", "blue", [] ],
+    [ "r_azul:1", "led_azul:A", "blue", [] ],
+    [ "led_azul:C", "uno:GND.1", "black", [] ],
+    [ "uno:2", "boton:1.l", "green", [] ],
+    [ "boton:2.r", "uno:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
