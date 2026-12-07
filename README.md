@@ -5,13 +5,12 @@
 Semáforo peatonal a escala hecho con Arduino UNO y FreeRTOS. El semáforo repite la secuencia Verde → Amarillo → Rojo y, como en los semáforos peatonales reales, tiene un botón para que el peatón pida el paso.
 
 **Instituto Politécnico Nacional · Escuela Superior de Cómputo**
-Embedded Systems · Grupo 6CM5
+Embedded Systems · Grupo 6CM5 - Impartida por: Miguel Angel Aleman Arce
 
 Tarea: Creación de un ejercicio de la creación de una tarea en RTOS.
 
 Realizado por:
 - Mendez Rosales Miguel Angel
-- Miguel Angel Aleman Arce
 
 ## Descripción
 
